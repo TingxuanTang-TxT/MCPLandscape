@@ -1,0 +1,16 @@
+**
+!multiagent/
+!multiagent/pyproject.toml
+!multiagent/README.md
+!multiagent/config.example.json
+!multiagent/src/
+!multiagent/src/**
+!multiagent/db/
+!multiagent/db/**
+!multiagent/experiments/
+!multiagent/experiments/sampling/
+!multiagent/experiments/sampling/*.example.json
+!taxonomy/
+!taxonomy/mcp_server_two_layer_taxonomy.md
+**/__pycache__/
+**/*.pyc

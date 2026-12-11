@@ -1,7 +1,0 @@
-.env
-.git
-backups
-exports
-__pycache__
-*.pyc
-.DS_Store

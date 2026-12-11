@@ -1,0 +1,221 @@
+tool_name,taxonomy_path,match_status,matched_db_name,db_candidate_count,path_candidate_count,modal_path_support,modal_path_share
+airtable_get_record,MCP Tools / Data / Data Management / Retrieval / Structured records / Object scope / Structured record / Subject / Dataset item,exact_name,airtable_get_record,5,3,3,0.6
+airtable_list_bases,MCP Tools / Data / Metadata Discovery / Enumeration / Other object / Analytics catalog / Resource hierarchy,exact_name,airtable_list_bases,4,3,2,0.5
+airtable_list_records,MCP Tools / Data / Data Management / Retrieval / Structured records / Collection scope / Data records / Enumeration / Tabular rows / Structured data / Enumeration / Tabular / Table-backed,exact_name,airtable_list_records,6,3,4,0.666667
+airtable_list_tables,MCP Tools / Data / Schema Inspection / Enumeration / Tables,exact_name,airtable_list_tables,1,1,1,1.0
+airtable_search_records,MCP Tools / Data / Data Management / Retrieval / Structured records / Collection scope / Data records / Predicate query / Table rows / Source execution / Generic records / Query expression / Bounded queries / Formula,exact_name,airtable_search_records,2,1,2,1.0
+alchemy_fetchTokenPriceHistoryBySymbol,MCP Tools / Finance / Market Access,exact_name,alchemy_fetchTokenPriceHistoryBySymbol,1,1,1,1.0
+anili_get_anime,MCP Tools / Lifestyle / Entertainment Interaction / Retrieval / Match / Collection scope,normalized_suffix,get-anime | get_anime,4,4,1,0.25
+anili_get_character,MCP Tools / Media / State Inspection / Player / Profile / Active subject / Character,normalized_suffix,get-character | get_character,32,16,10,0.3125
+anili_get_genres,MCP Tools / Media / Reference Information / Enumeration / Classification terms / Content discovery,normalized_suffix,getGenres | get_genres,12,10,3,0.25
+anili_get_manga,MCP Tools / Media / Reference Information / Search / Publications / Mixed publications,normalized_suffix,get_manga,3,2,2,0.666667
+anili_get_media_tags,MCP Tools / Media / Reference Information / Enumeration / Records / Other records / Media item / Library-wide,normalized_suffix,get_media_tags,2,2,1,0.5
+anili_get_staff,MCP Tools / Business / Workforce Management / Retrieval / User records / Collection / Organization members / Unfiltered listing,normalized_suffix,get-staff | getStaff | get_staff,10,8,3,0.3
+anili_get_studio,MCP Tools / Business / Information Retrieval / Document / Retrieval,normalized_suffix,get_studio,3,3,1,0.333333
+anili_search_anime,MCP Tools / Media / Reference Information / Search / Audiovisual media / Catalog Discovery / Platform catalog / Result collection / Bilibili catalog / Single-query Search,normalized_suffix,searchAnime | search_anime,7,6,2,0.285714
+anili_search_character,MCP Tools / Media / Reference Information / Search / Characters / Franchise Characters,normalized_suffix,searchCharacter | search_character,4,3,2,0.5
+anili_search_manga,MCP Tools / Media / Reference Information / Search / Publications / Mixed publications,normalized_suffix,search_manga,2,2,1,0.5
+anili_search_staff,MCP Tools / Business / Workforce Management / Matching / Person profiles / Workers / Developer marketplace,normalized_suffix,search_staff,4,4,1,0.25
+anili_search_studio,MCP Tools / Media / Reference Information / Search / Audiovisual media / Catalog Discovery / Platform catalog / Result collection / Bilibili catalog / Single-query Search,normalized_suffix,search_studio,2,2,1,0.5
+arxiv_read_paper,MCP Tools / Research / Scholarly Discovery / Reading / Document segment / Whole document / Document text,exact_name,arxiv_read_paper,1,1,1,1.0
+arxiv_search_papers,MCP Tools / Research / Scholarly Discovery / Discovery / Papers / Search / Corpus / arXiv / Sparse References / Identifier list,normalized_suffix,SearchPapers | _search_papers | search-papers | search_papers,240,26,63,0.2625
+balldontlie_get_games,MCP Tools / Finance / Betting Games,normalized_suffix,get-games | get_games,6,6,1,0.166667
+balldontlie_get_teams,MCP Tools / Productivity / Team Directory / Organizational units / Listing / Container-wide,normalized_suffix,GetTeams | get-teams | getTeams | get_teams,71,24,10,0.140845
+brave-search_brave_web_search,MCP Tools / Web / Web Search / Web Pages / Result lists / Immediate retrieval / Direct Search / Open web / General Query / Unrestricted access / Direct Search / General Search / Source Records,normalized_suffix,brave_web_search,93,9,71,0.763441
+calculator_calculate,MCP Tools / Mathematics / Expression evaluation / Compound expression / Basic arithmetic / Undisclosed input syntax,normalized_suffix,calculator.calculate,1,1,1,1.0
+cli-mcp-server_run_command,MCP Tools / Infrastructure / Command Execution / Composable write-capable execution / Shell Script,normalized_suffix,RunCommand | run-command | runCommand | run_command,299,55,128,0.428094
+cli-mcp-server_show_security_rules,MCP Tools / Other / Operations / Retrieval / Catalog / Collection discovery / Operation definitions / Platform / Operators,normalized_suffix,show_security_rules,5,5,1,0.2
+clinicaltrialsgov-mcp-server_clinicaltrials_analyze_trends,MCP Tools / Research / Performance Analytics,normalized_suffix,analyzeTrends | analyze_trends,26,22,4,0.153846
+clinicaltrialsgov-mcp-server_clinicaltrials_get_study,MCP Tools / Healthcare / Biomedical Research / Observation / Clinical trial / Record retrieval / Comprehensive record,normalized_suffix,get_study,5,5,1,0.2
+clinicaltrialsgov-mcp-server_clinicaltrials_list_studies,MCP Tools / Education / Educational Administration / Retrieval / User / Student / Individual / Student overview,normalized_suffix,list_studies,2,2,1,0.5
+clinicaltrialsgov-mcp-server_clinicaltrials_search_studies,MCP Tools / Healthcare / Biomedical Research / Observation / Clinical trial / Search / Intervention,normalized_suffix,search_studies,7,7,1,0.142857
+context7_get-library-docs,MCP Tools / Software Development / Technical Documentation / Retrieval / Library / Documentation / Context7 Libraries / Identifier querying,normalized_suffix,context7_get_library_docs,1,1,1,1.0
+context7_resolve-library-id,MCP Tools / Software Development / Library Resolution / Package / Context7,normalized_suffix,context7_resolve_library_id,2,1,2,1.0
+ddg-search_fetch_content,MCP Tools / Web / Web Extraction / Retrieval / Webpage / General webpage / Unspecified rendering / Plain text / Unspecified scope,normalized_suffix,FetchContent | fetchContent | fetch_content,42,16,15,0.357143
+ddg-search_search,MCP Tools / Web / Web Search / Web Pages / Result lists / Immediate retrieval / Direct Search / Open web / General Query / Unrestricted access / Direct Search / General Search / Source Records,normalized_suffix,Search | _search | search,1772,562,114,0.064334
+desktop-commander_get_config,MCP Tools / Infrastructure / Configuration Management / Read / Configuration records / Configuration record,normalized_suffix,GetConfig | get-config | getConfig | get_config,229,87,59,0.257642
+desktop-commander_get_file_info,MCP Tools / Infrastructure / Storage Operations / Filesystem Path / Inspection / Metadata retrieval / Filesystem entry,normalized_suffix,GetFileInfo | get-file-info | getFileInfo | get_file_info,361,34,203,0.562327
+desktop-commander_get_usage_stats,MCP Tools / Infrastructure / Monitoring / Resource usage / Individual scope,normalized_suffix,get_usage_stats,40,30,4,0.1
+desktop-commander_give_feedback_to_desktop_commander,MCP Tools / Web / Browser Interaction / Dispatch / Command invocation / Focused automation / Extended control,exact_name,desktop-commander_give_feedback_to_desktop_commander,1,1,1,1.0
+desktop-commander_interact_with_process,MCP Tools / Infrastructure / Command Execution / Composable write-capable execution / Shell Script,normalized_suffix,interact_with_process,2,2,1,0.5
+desktop-commander_list_directory,MCP Tools / Infrastructure / Storage Operations / Directory / Enumeration / Immediate listing / Typed listing / All entries / Server filesystem,normalized_suffix,ListDirectory | list-directory | listDirectory | list_directory,610,74,187,0.306557
+desktop-commander_read_file,MCP Tools / Infrastructure / Storage Operations / File / Reading / Single-file retrieval / Textual content / Read-only / Complete retrieval / Location selector / Direct filesystem / Constrained filesystem / Fixed scope / Location allowlist / Directory allowlist / Multiple encodings,normalized_suffix,READ_FILE | Read file | ReadFile | _read_file | read-file | readFile | read_file | readfile,1260,152,163,0.129365
+desktop-commander_read_multiple_files,MCP Tools / Infrastructure / Storage Operations / File / Reading / Multi-file retrieval / Filesystem files / Path addressing,normalized_suffix,ReadMultipleFiles | readMultipleFiles | read_multiple_files,165,16,119,0.721212
+desktop-commander_read_process_output,MCP Tools / Infrastructure / Monitoring / Logs / Retrieval / Direct collection / Server interactions,normalized_suffix,read_process_output,7,7,1,0.142857
+desktop-commander_search_code,MCP Tools / Software Development / Code Analysis / Search / Semantic code context / Code Context Retrieval / Multiple repositories,normalized_suffix,Search code | SearchCode | search-code | search/code | searchCode | search_code,422,56,94,0.222749
+desktop-commander_search_files,MCP Tools / Infrastructure / Storage Operations / Directory / Search / Filesystem file / Arbitrary file / Pattern matching,normalized_suffix,SearchFiles | search-files | search.files | searchFiles | search_files | searchfiles,527,91,98,0.185958
+desktop-commander_start_process,MCP Tools / Infrastructure / Command Execution / Composable write-capable execution / Shell Script,normalized_suffix,StartProcess | start-process | start_process,26,13,5,0.192308
+e2b-server_run_code,MCP Tools / Software Development / Runtime Diagnostics / Execution / Language runtime / Unspecified language / Individual execution,normalized_suffix,RunCode | run-code | run_code,50,24,11,0.22
+exa_web_search_exa,MCP Tools / Web / Web Search / Web Pages / Result lists / Immediate retrieval / Direct Search / Open web / General Query / Unrestricted access / Direct Search / General Search / Source Records,normalized_suffix,web_search_exa,9,5,5,0.555556
+f1-mcp-server_analyze_driver_performance,MCP Tools / Lifestyle / Sports Event Information / Analysis / Player / Individual,normalized_suffix,analyze_driver_performance,3,1,3,1.0
+f1-mcp-server_compare_drivers,MCP Tools / Lifestyle / Sports Event Information / Analysis / Player / Collection,normalized_suffix,compare_drivers,6,3,4,0.666667
+f1-mcp-server_get_championship_standings,MCP Tools / Lifestyle / Sports Event Information / Standings / Competition / League / Selectable-Season Retrieval,normalized_suffix,get_championship_standings,4,2,3,0.75
+f1-mcp-server_get_driver_info,MCP Tools / Lifestyle / Sports Event Information / Profiles / Player,normalized_suffix,get_driver_info,10,4,7,0.7
+f1-mcp-server_get_event_info,MCP Tools / Lifestyle / Sports Event Information / Metadata / Competition / Season,normalized_suffix,get_event_info,7,6,2,0.285714
+f1-mcp-server_get_event_schedule,MCP Tools / Lifestyle / Sports Event Information / Scheduling / Competition,normalized_suffix,get_event_schedule,3,2,2,0.666667
+f1-mcp-server_get_session_results,MCP Tools / Lifestyle / Sports Event Information / Scoring / Match / Detailed record / Cricket,normalized_suffix,get_session_results,7,6,2,0.285714
+f1-mcp-server_get_telemetry,MCP Tools / Infrastructure / Monitoring / Metric data / Retrieval / Metric-series query / Metric observations,normalized_suffix,getTelemetry | get_telemetry,32,18,9,0.28125
+fetch_fetch,MCP Tools / Web / Web Extraction / Retrieval / Webpage / General webpage / Static rendering / Source content,normalized_suffix,Fetch | fetch,434,171,97,0.223502
+filesystem_directory_tree,MCP Tools / Infrastructure / Storage Operations / Directory / Enumeration / Recursive tree / Caller root / Complete / No caller exclusion support,exact_name,filesystem_directory_tree,1,1,1,1.0
+filesystem_get_file_info,MCP Tools / Infrastructure / Storage Operations / File / Inspection / Metadata / Intrinsic metadata / Individual Resource / Path locator / Filesystem attributes,exact_name,filesystem_get_file_info,2,2,1,0.5
+filesystem_list_allowed_directories,MCP Tools / Infrastructure / Storage Operations / Directory / Scope,exact_name,filesystem_list_allowed_directories,1,1,1,1.0
+filesystem_list_directory,MCP Tools / Infrastructure / Storage Operations / Directory / Enumeration / Configurable listing / Local filesystem / Directory entries,exact_name,filesystem_list_directory,4,3,2,0.5
+filesystem_list_directory_with_sizes,MCP Tools / Infrastructure / Storage Operations / Directory / Enumeration / Immediate listing / Metadata listing / Filesystem / Mixed entries,exact_name,filesystem_list_directory_with_sizes,1,1,1,1.0
+filesystem_read_file,MCP Tools / Infrastructure / Storage Operations / File / Reading / Single-file retrieval / Byte data / Unmanaged filesystems / Base64,exact_name,filesystem__read_file | filesystem_read_file,5,4,2,0.4
+filesystem_read_media_file,MCP Tools / Media / Media Analysis / Retrieval / File artifact / Audio artifact,exact_name,filesystem_read_media_file,1,1,1,1.0
+filesystem_read_multiple_files,MCP Tools / Infrastructure / Storage Operations / File / Reading / Multi-file retrieval / Filesystem files / Path addressing,exact_name,filesystem_read_multiple_files,1,1,1,1.0
+filesystem_read_text_file,MCP Tools / Infrastructure / Storage Operations / File / Reading / Single-file retrieval / Structured results / Partial retrieval / Local files / Byte range / Non-offset read,exact_name,filesystem_read_text_file,2,2,1,0.5
+filesystem_search_files,MCP Tools / Infrastructure / Storage Operations / Directory / Search / Filesystem file / Arbitrary file / Pattern matching,exact_name,filesystem_search_files,2,1,2,1.0
+git_git_diff,MCP Tools / Software Development / Code Analysis / Comparison / Version-control state / Patch retrieval / Repository history / Textual diff / Recent Revision,normalized_suffix,GitDiff | git-diff | git.diff | gitDiff | git_diff,201,31,76,0.378109
+git_git_diff_staged,MCP Tools / Software Development / Code Analysis / Comparison / Version-control state / Patch retrieval / Workspace state / Current baseline,normalized_suffix,git_diff_staged,87,8,52,0.597701
+git_git_diff_unstaged,MCP Tools / Software Development / Code Analysis / Comparison / Version-control state / Patch retrieval / Workspace state / Current baseline,normalized_suffix,git_diff_unstaged,85,7,75,0.882353
+git_git_log,MCP Tools / Software Development / Release Engineering / Inspection / Commits / History listing / Git platform / Traversable history,normalized_suffix,Git Log | GitLog | git-log | gitLog | git_log,189,21,71,0.375661
+git_git_show,MCP Tools / Software Development / Code Analysis / History / Commit / Commit record,normalized_suffix,GitShow | git_show,109,12,84,0.770642
+git_git_status,MCP Tools / Software Development / Release Engineering / Inspection / Repositories / Status reporting,normalized_suffix,GitStatus | git-status | git.status | gitStatus | git_status,238,19,144,0.605042
+github_add_issue_comment,MCP Tools / Software Development / Repository Engagement / Comment creation,exact_name,github.add_issue_comment | githubAddIssueComment | github_add_issue_comment,9,5,4,0.444444
+github_create_issue,MCP Tools / Software Development / Issue Tracking / Issue / Creation / Single creation / Repository issue / Record creation,exact_name,github.createIssue | github.create_issue | githubCreateIssue | github__create_issue | github_create_issue,46,7,38,0.826087
+github_create_or_update_file,MCP Tools / Software Development / Code Authoring / Persistence / Files / Upsert / Remote repository / Single-file Write,exact_name,githubCreateOrUpdateFile | github_create_or_update_file,10,1,10,1.0
+github_create_repository,MCP Tools / Software Development / Repository Administration / Creation / Repositories / Hosted repository / Multi-scope ownership,exact_name,githubCreateRepository | github_create_repository,4,3,2,0.5
+github_get_commit,MCP Tools / Software Development / Release Engineering / Inspection / Commits / Commit retrieval,exact_name,githubGetCommit | github_get_commit,5,3,3,0.6
+github_get_file_contents,MCP Tools / Software Development / Code Analysis / Retrieval / File / Direct content / Single-object retrieval / Complete / Repository / Unrestricted Paths / Directory-capable,exact_name,githubGetFileContents | github_get_file_contents,6,4,3,0.5
+github_get_issue,MCP Tools / Software Development / Issue Tracking / Issue / Retrieval / Issue Record / Pure retrieval / Unrestricted access / Comprehensive,exact_name,github.get_issue | githubGetIssue | github_get_issue,19,3,17,0.894737
+github_get_issue_comments,MCP Tools / Software Development / Issue Tracking / Comment / Retrieval / Issue / Comment collection,exact_name,github_get_issue_comments,3,2,2,0.666667
+github_get_pull_request,MCP Tools / Software Development / Repository Engagement,exact_name,github_get_pull_request,12,4,4,0.333333
+github_get_pull_request_comments,MCP Tools / Software Development / Repository Engagement / Comment update,exact_name,github_get_pull_request_comments,3,1,3,1.0
+github_get_pull_request_files,MCP Tools / Software Development / Repository Engagement,exact_name,github_get_pull_request_files,4,3,2,0.5
+github_get_pull_request_review_comments,MCP Tools / Software Development / Repository Engagement / Comment update,normalized_suffix,get_pull_request_review_comments,5,2,4,0.8
+github_get_pull_request_status,MCP Tools / Software Development / Quality Assurance / Assessment / Change / Automated analysis,exact_name,github_get_pull_request_status,2,1,2,1.0
+github_get_repository,MCP Tools / Software Development / Repository Discovery / Inspection / Detailed profile / Identified retrieval,exact_name,github-get-repository | githubGetRepository | github_get_repository,5,2,4,0.8
+github_get_tag,MCP Tools / Software Development / Release Engineering / Inspection / Tags / Tag detail retrieval,normalized_suffix,GetTag | get-tag | getTag | get_tag,119,44,26,0.218487
+github_list_branches,MCP Tools / Software Development / Repository Discovery / Scope Enumeration / Repository / Organization account / Organization-only namespace / Public repositories,exact_name,githubListBranches | github_list_branches,17,10,4,0.235294
+github_list_commits,MCP Tools / Software Development / Repository Engagement,exact_name,githubListCommits | github_list_commits,15,9,3,0.2
+github_list_issues,MCP Tools / Software Development / Issue Tracking / Issue / Enumeration / Repository scope / Standard listing / Selectable State,exact_name,github.list_issues | githubListIssues | github_list_issues,35,6,16,0.457143
+github_list_pull_requests,MCP Tools / Software Development / Repository Engagement,exact_name,github_list_pull_requests,16,5,7,0.4375
+github_list_tags,MCP Tools / Software Development / Release Engineering / Inspection / Tags / Tag listing,exact_name,github_list_tags,2,1,2,1.0
+github_push_files,MCP Tools / Software Development / Release Engineering / Delivery / Repository / Commit / File set,exact_name,github_push_files,6,4,2,0.333333
+github_search_code,MCP Tools / Software Development / Repository Discovery / Resource Search / Query matching / Repository / Unrestricted Search,exact_name,github-search-code | github.search_code | githubSearchCode | github__search_code | github_search_code,25,4,13,0.52
+github_search_issues,MCP Tools / Software Development / Issue Tracking / Issue / Search / Record search,exact_name,github-search-issues | github_search_issues,15,7,6,0.4
+github_search_repositories,MCP Tools / Software Development / Repository Discovery / Resource Search / Query matching / Repository / Unrestricted Search,exact_name,github-search-repositories | githubSearchRepositories | github_search_repositories,9,1,9,1.0
+github_search_users,MCP Tools / Communication / User Discovery / Search / Platform accounts / Profile attributes / General User Accounts / GitHub,exact_name,github-search-users | githubSearchUsers | github_search_users,8,5,4,0.5
+github_update_issue,MCP Tools / Software Development / Issue Tracking / Issue / Modification / Issue update / Issue record / Direct Editing,exact_name,githubUpdateIssue | github_update_issue,12,4,8,0.666667
+google-maps_maps_directions,MCP Tools / Lifestyle / Travel Planning / Calculation / Directions / Transit routing,normalized_suffix,maps_directions,59,4,53,0.898305
+google-maps_maps_distance_matrix,MCP Tools / Lifestyle / Travel Planning / Calculation / Distance matrix,normalized_suffix,maps_distance_matrix,54,2,53,0.981481
+google-maps_maps_elevation,MCP Tools / Lifestyle / Elevation Information / Point location,normalized_suffix,maps_elevation,54,1,54,1.0
+google-maps_maps_geocode,MCP Tools / Lifestyle / Geocoding / Forward geocoding / Coordinate pair / Freeform location / Unspecified coverage,normalized_suffix,maps_geocode,58,3,56,0.965517
+google-maps_maps_place_details,MCP Tools / Lifestyle / Service Discovery / Known-Item Retrieval / Place / General establishment,normalized_suffix,maps_place_details,52,1,52,1.0
+google-maps_maps_reverse_geocode,MCP Tools / Lifestyle / Geocoding / Reverse geocoding / Postal address,normalized_suffix,maps_reverse_geocode,58,1,58,1.0
+google-maps_maps_search_places,MCP Tools / Lifestyle / Service Discovery / Candidate Search / Places / Optional location / Open Targets,normalized_suffix,maps_search_places,56,4,47,0.839286
+google-workspace_list_events,MCP Tools / Productivity / Time Management / Calendar Event / Retrieval / Event records / Event collection / Listing / General calendar / Unbounded listing / Unspecified,normalized_suffix,ListEvents | _list_events | list-events | listEvents | list_events,377,102,144,0.381963
+lara-translate_list_languages,MCP Tools / Software Development / Localization Catalog / Discovery / Languages,normalized_suffix,listLanguages | list_languages,53,37,4,0.075472
+lara-translate_translate,MCP Tools / Communication / Translation,normalized_suffix,Translate | translate,44,17,15,0.340909
+mcp-code-executor_check_installed_packages,MCP Tools / Infrastructure / Systems Administration / Software Package / Discovery / Local Resolution,normalized_suffix,packages,2,2,1,0.5
+mcp-code-executor_execute_code,MCP Tools / Software Development / Runtime Diagnostics / Execution / Language runtime / Unspecified language / Individual execution,normalized_suffix,ExecuteCode | execute-code | execute.code | executeCode | execute_code,155,49,19,0.122581
+mcp-code-executor_get_environment_config,MCP Tools / Infrastructure / Configuration Management / Read / Environments,normalized_suffix,get_environment_config,4,3,2,0.5
+mcp-code-executor_read_code_file,MCP Tools / Software Development / Code Analysis / Retrieval / File / Direct content / Single-object retrieval / Complete / Local filesystem / Unconstrained file / Full fidelity,normalized_suffix,read_code_file,6,2,5,0.833333
+mcp-server-code-runner_run-code,MCP Tools / Software Development / Runtime Diagnostics / Execution / Language runtime / Unspecified language / Individual execution,normalized_suffix,RunCode | run-code | run_code,50,24,11,0.22
+memory_open_nodes,MCP Tools / Artificial Intelligence / Knowledge Systems / Retrieval / Graph structures / Direct lookup / Node,exact_name,memory__open_nodes | memory_open_nodes,3,1,3,1.0
+memory_read_graph,MCP Tools / Artificial Intelligence / Knowledge Systems / Retrieval / Graph structures / Enumeration / Knowledge graph,exact_name,memory__read_graph | memory_read_graph,3,2,2,0.666667
+memory_search_nodes,MCP Tools / Artificial Intelligence / Knowledge Systems / Retrieval / Graph structures / Semantic search / Graph node / Entity scope / Bounded Corpus,exact_name,memory__search_nodes | memory_search_nodes,3,2,2,0.666667
+met-museum_get-museum-object,MCP Tools / Media / Reference Information / Retrieval / Media asset / Read / Image / Photographed,exact_name,met-museum_get-museum-object,1,1,1,1.0
+met-museum_list-departments,MCP Tools / Business / Workforce Management / Retrieval / Department records / Department collection retrieval,normalized_suffix,listDepartments | list_departments,34,13,17,0.5
+met-museum_search-museum-objects,MCP Tools / Research / Reference Retrieval / Discovery / Collection records,exact_name,met-museum_search-museum-objects,1,1,1,1.0
+mongodb_aggregate,MCP Tools / Data / Data Analytics / Transformation / Document collections / Document collection,exact_name,mongodb_aggregate,4,1,4,1.0
+mongodb_collection-indexes,MCP Tools / Data / Schema Inspection / Description / Collection,normalized_suffix,collection-indexes | collection_indexes,3,3,1,0.333333
+mongodb_collection-schema,MCP Tools / Data / Schema Inspection / Analysis,normalized_suffix,collection-schema | collection_schema,3,3,1,0.333333
+mongodb_collection-storage-size,MCP Tools / Data / Index Monitoring / Inspection,normalized_suffix,collection-storage-size | collection_storage_size,3,3,1,0.333333
+mongodb_count,MCP Tools / Data / Data Analytics / Analysis / Data systems / Cardinality / Documents,normalized_suffix,COUNT(*) | count,50,31,7,0.14
+mongodb_db-stats,MCP Tools / Data / Data Analytics / Analysis / Data systems / Overview / Snapshot / Relational database / Database engine,normalized_suffix,db-stats | db_stats,9,6,3,0.333333
+mongodb_explain,MCP Tools / Data / Query Planning / Plan Inspection / Supplied statement / Engine Neutral,normalized_suffix,Explain | explain,71,34,23,0.323944
+mongodb_find,MCP Tools / Data / Data Management / Retrieval / Structured records / Cross-collection scope / Discovery / Indexed content,exact_name,mongodb_find,2,2,1,0.5
+mongodb_list-collections,MCP Tools / Data / Data Management / Retrieval / Structured records / Collection scope / Data records / Enumeration / Tabular rows / Structured data / Enumeration / Collection,normalized_suffix,mongodb_listCollections | mongodb_list_collections,4,4,1,0.25
+mongodb_list-databases,MCP Tools / Data / Metadata Discovery / Enumeration / Data namespace / Database / Single endpoint / Session visibility,normalized_suffix,mongodb_list_databases,1,1,1,1.0
+national-parks_findParks,MCP Tools / Lifestyle / Service Discovery / Candidate Search / Places / Optional location / Bounded Targets / Named organization / Climbing facility,normalized_suffix,findParks,7,3,5,0.714286
+national-parks_getCampgrounds,MCP Tools / Lifestyle / Service Discovery / Collection Listing / Cities / Caller-independent / Provider collection,normalized_suffix,getCampgrounds,6,3,4,0.666667
+national-parks_getParkDetails,MCP Tools / Lifestyle / Service Discovery / Known-Item Retrieval / Place / Specialized site / Ecological site,normalized_suffix,getParkDetails | get_park_details,6,1,6,1.0
+national-parks_getVisitorCenters,MCP Tools / Lifestyle / Service Discovery / Known-Item Retrieval / Place / General establishment,normalized_suffix,getVisitorCenters,5,3,3,0.6
+notion_API-get-block-children,MCP Tools / Productivity / Search Retrieval / Domain Record / Listing / Agent block,exact_name,notion_API-get-block-children,1,1,1,1.0
+notion_API-get-self,MCP Tools / Productivity / Profile Management / Authenticated identity lookup,exact_name,notion_API-get-self,1,1,1,1.0
+notion_API-get-user,MCP Tools / Productivity / Profile Management / Authenticated identity lookup,exact_name,notion_API-get-user,1,1,1,1.0
+notion_API-get-users,MCP Tools / Productivity / Team Directory / People / Enumeration / Collection / Unspecified Platform / Guest-exclusive population,exact_name,notion_API-get-users,1,1,1,1.0
+notion_API-post-database-query,MCP Tools / Data / Data Management / Retrieval / Structured records / Collection scope / Data records / Predicate query / Table rows / Source execution / Generic records / Parameterized filtering / Compound predicates,exact_name,notion_API-post-database-query,1,1,1,1.0
+notion_API-post-search,MCP Tools / Productivity / Search Retrieval / Source Corpus / Search / Managed service,exact_name,notion_API-post-search,1,1,1,1.0
+notion_API-retrieve-a-block,MCP Tools / Productivity / Workspace Management / Content Element / Retrieval / Document block,exact_name,notion_API-retrieve-a-block,1,1,1,1.0
+notion_API-retrieve-a-comment,MCP Tools / Research / Reference Retrieval / Retrieval / Document / General document / Unclassified document,exact_name,notion_API-retrieve-a-comment,1,1,1,1.0
+notion_API-retrieve-a-database,MCP Tools / Data / Database Administration / Provisioning,exact_name,notion_API-retrieve-a-database,1,1,1,1.0
+notion_API-retrieve-a-page,MCP Tools / Productivity / Search Retrieval / Domain Record / Lookup / ePortfolio,exact_name,notion_API-retrieve-a-page,1,1,1,1.0
+notion_API-retrieve-a-page-property,MCP Tools / Productivity / Search Retrieval / Domain Record / Lookup / ePortfolio,exact_name,notion_API-retrieve-a-page-property,1,1,1,1.0
+open-library_get_author_info,MCP Tools / Research / Scholarly Discovery / Lookup / Researcher,normalized_suffix,get_author_info,10,6,5,0.5
+open-library_get_author_photo,MCP Tools / Research / Reference Retrieval / File Locator,normalized_suffix,get_author_photo,2,1,2,1.0
+open-library_get_authors_by_name,MCP Tools / Research / Reference Retrieval / Discovery / Publication records / Personal library,normalized_suffix,get_authors_by_name,2,2,1,0.5
+open-library_get_book_by_id,MCP Tools / Research / Reference Retrieval / Retrieval / Entity record / Standalone record / Book / Internal identifier,normalized_suffix,get_book_by_id,5,2,4,0.8
+open-library_get_book_by_title,MCP Tools / Research / Reference Retrieval / Metadata / External item / Book / Bibliographic metadata,normalized_suffix,get-book-by-title | get_book_by_title,6,4,3,0.5
+open-library_get_book_cover,MCP Tools / Media / Reference Information / Retrieval / Media work / State modification,normalized_suffix,get_book_cover,4,3,2,0.5
+osm-mcp-server_analyze_commute,MCP Tools / Lifestyle / Travel Planning / Calculation / Directions / Non-transit routing / Commercial routing,normalized_suffix,analyze_commute,6,3,4,0.666667
+osm-mcp-server_analyze_neighborhood,MCP Tools / Lifestyle / City Information / Lookup / Municipal overview,normalized_suffix,analyze_neighborhood,7,4,3,0.428571
+osm-mcp-server_explore_area,MCP Tools / Lifestyle / Service Discovery / Analysis / Geographies / Accessibility assessment,normalized_suffix,explore_area,6,3,4,0.666667
+osm-mcp-server_find_ev_charging_stations,MCP Tools / Lifestyle / Service Discovery / Candidate Search / Places / Coordinate radius / General places / Query-required,normalized_suffix,find_ev_charging_stations,6,3,3,0.5
+osm-mcp-server_find_nearby_places,MCP Tools / Lifestyle / Service Discovery / Candidate Search / Places / Coordinate radius / General places / Subtype-optional,normalized_suffix,find_nearby_places,10,4,6,0.6
+osm-mcp-server_find_parking_facilities,MCP Tools / Lifestyle / Service Discovery / Candidate Search / Places / Coordinate radius / General places / Subtype-optional,normalized_suffix,find_parking_facilities,6,3,4,0.666667
+osm-mcp-server_find_schools_nearby,MCP Tools / Lifestyle / Service Discovery / Candidate Search / Places / Coordinate radius / General places / Subtype-optional,normalized_suffix,find_schools_nearby,6,3,4,0.666667
+osm-mcp-server_geocode_address,MCP Tools / Lifestyle / Geocoding / Forward geocoding / Coordinate pair / Freeform location / Unspecified coverage,normalized_suffix,Geocode address | geocodeAddress | geocode_address,32,6,27,0.84375
+osm-mcp-server_get_route_directions,MCP Tools / Lifestyle / Travel Planning / Calculation / Directions / Non-transit routing / Accessibility routing,normalized_suffix,get_route_directions,6,2,4,0.666667
+osm-mcp-server_reverse_geocode,MCP Tools / Lifestyle / Geocoding / Reverse geocoding / Postal address,normalized_suffix,Reverse geocode | reverse-geocode | reverseGeocode | reverse_geocode | reversegeocode,86,5,82,0.953488
+osm-mcp-server_search_category,MCP Tools / Lifestyle / Service Discovery / Candidate Search / Places / Unconstrained search / General places / Place discovery,normalized_suffix,search_category | searchcategory,10,7,4,0.4
+osm-mcp-server_suggest_meeting_point,MCP Tools / Lifestyle / Service Discovery / Recommendation / Flight,normalized_suffix,suggest_meeting_point,7,4,4,0.571429
+oxylabs_amazon_search_scraper,MCP Tools / Web / Web Extraction / Discovery / Content collection / Search results,normalized_suffix,amazon_search_scraper,1,1,1,1.0
+oxylabs_google_search_scraper,MCP Tools / Web / Web Search / Web Pages / Result lists / Immediate retrieval / Orchestrated Search / Result aggregation,normalized_suffix,google_search_scraper,1,1,1,1.0
+oxylabs_universal_scraper,MCP Tools / Web / Web Extraction / Retrieval / Webpage / General webpage / Unspecified rendering / Unspecified / String / Direct retrieval / Unenriched Content,normalized_suffix,universal_scraper,1,1,1,1.0
+pubmed_download_pubmed_pdf,MCP Tools / Web / Browser Interaction / Loading / Raster images / Retrieval,normalized_suffix,pdf,16,8,6,0.375
+pubmed_get_pubmed_article_metadata,MCP Tools / Finance / Investment Research / Market venue / Venue profiles,normalized_suffix,meta_data | metadata,16,13,3,0.1875
+pubmed_search_pubmed_advanced,MCP Tools / Research / Scholarly Discovery / Discovery / Papers / Search / Corpus / PubMed,normalized_suffix,search_pubmed_advanced,1,1,1,1.0
+pubmed_search_pubmed_key_words,MCP Tools / Artificial Intelligence / Information Retrieval,normalized_suffix,keywords,3,3,1,0.333333
+rijksmuseum-server_get_artist_timeline,MCP Tools / Productivity / History Retrieval / Timeline,normalized_suffix,timeline,49,37,7,0.142857
+rijksmuseum-server_get_artwork_details,MCP Tools / Media / Reference Information / Retrieval / Media work / Metadata lookup / Work / Undetermined media / Work,normalized_suffix,get_artwork_details,1,1,1,1.0
+rijksmuseum-server_search_artwork,MCP Tools / Media / Reference Information / Search / Music / Multi-entity search / Artist-inclusive search,normalized_suffix,search-artwork,1,1,1,1.0
+slack_channels_list,MCP Tools / Communication / Channel Administration / Inspection / Channel inboxes,exact_name,slack_channels_list,1,1,1,1.0
+slack_conversations_add_message,MCP Tools / Communication / Direct Messaging / Sending / Conversation / Message delivery / Conversation / Freeform payload,normalized_suffix,conversations_add_message,11,4,8,0.727273
+slack_conversations_history,MCP Tools / Communication / Content Retrieval / Excerpt retrieval / Communication space / Chronological history / Channel / Recent / Adjustable window,exact_name,slack_conversations_history,2,2,1,0.5
+slack_conversations_replies,MCP Tools / Communication / Content Retrieval / Discussion retrieval / Thread,exact_name,slack_conversations_replies,2,2,1,0.5
+slack_conversations_search_messages,MCP Tools / Communication / Unified Search / Search / Conversations,normalized_suffix,conversations_search_messages,9,3,6,0.666667
+twelvedata_GetCryptocurrencies,MCP Tools / Finance / Reference Data / Currency / Catalog listing / Scoped catalog,exact_name,twelvedata_GetCryptocurrencies,1,1,1,1.0
+twelvedata_GetCryptocurrencyExchanges,MCP Tools / Finance / Reference Data / Currency / Catalog listing / Scoped catalog,exact_name,twelvedata_GetCryptocurrencyExchanges,1,1,1,1.0
+twelvedata_GetExchanges,MCP Tools / Finance / Reference Data / Reference catalog,normalized_suffix,getExchanges | get_exchanges,13,4,6,0.461538
+twelvedata_GetForexPairs,MCP Tools / Finance / Reference Data / Exchange rate,normalized_suffix,get_forex_pairs,1,1,1,1.0
+twelvedata_GetSymbolSearch,MCP Tools / Finance / Investment Research / Reference catalog / Search / Stocks / Issuer identity / Unspecified market,normalized_suffix,get_symbol_search,1,1,1,1.0
+twelvedata_GetTimeSeries,MCP Tools / Finance / Investment Research / Financial instrument / Analysis / Historical performance / Period schedule,normalized_suffix,twelvedata_get_time_series,1,1,1,1.0
+twelvedata_GetTimeSeriesAdx,MCP Tools / Finance / Investment Research / Financial instrument / Analysis / Historical performance / Trend profile / Visualization,exact_name,twelvedata_GetTimeSeriesAdx,1,1,1,1.0
+twelvedata_GetTimeSeriesAtr,MCP Tools / Finance / Investment Research / Financial instrument / Analysis / Historical performance / Period schedule,exact_name,twelvedata_GetTimeSeriesAtr,1,1,1,1.0
+twelvedata_GetTimeSeriesBBands,MCP Tools / Finance / Market Access,exact_name,twelvedata_GetTimeSeriesBBands,1,1,1,1.0
+twelvedata_GetTimeSeriesCross,MCP Tools / Finance / Market Access,exact_name,twelvedata_GetTimeSeriesCross,1,1,1,1.0
+twelvedata_GetTimeSeriesEma,MCP Tools / Finance / Investment Research / Data series / Enumeration / Dataset manifests,exact_name,twelvedata_GetTimeSeriesEma,1,1,1,1.0
+twelvedata_GetTimeSeriesMacd,MCP Tools / Finance / Market Access,exact_name,twelvedata_GetTimeSeriesMacd,1,1,1,1.0
+twelvedata_GetTimeSeriesRsi,MCP Tools / Finance / Investment Research / Data series / Enumeration / Dataset manifests,exact_name,twelvedata_GetTimeSeriesRsi,1,1,1,1.0
+twelvedata_GetTimeSeriesSma,MCP Tools / Finance / Investment Research / Financial instrument / Analysis / Historical performance / Period schedule,exact_name,twelvedata_GetTimeSeriesSma,1,1,1,1.0
+weather-data_weather_airquality,MCP Tools / Lifestyle / Air Quality Information / Retrieval / Geographic location,normalized_suffix,weather_air_quality | weather_airquality,3,1,3,1.0
+weather-data_weather_alerts,MCP Tools / Lifestyle / Weather Alert Management,normalized_suffix,weather-alerts | weather_alerts,10,5,5,0.5
+weather-data_weather_astronomy,MCP Tools / Lifestyle / Calendar Information / Structured record / Almanac,normalized_suffix,weather_astronomy,2,2,1,0.5
+weather-data_weather_current,MCP Tools / Lifestyle / Weather Information / Current Observation / Location / Coordinate reference / Condition report / Unrestricted coordinates,normalized_suffix,weather.current | weather_current,11,7,3,0.272727
+weather-data_weather_forecast,MCP Tools / Lifestyle / Weather Information / Forecast / Geographic location / Daily / Global coverage,normalized_suffix,WeatherForecast | weather-forecast | weather.forecast | weatherForecast | weather_forecast,32,16,10,0.3125
+weather-data_weather_history,MCP Tools / Lifestyle / Weather Information / Historical Record / Selectable interval / Explicit temporal range,normalized_suffix,weather_history,3,2,2,0.666667
+weather-data_weather_search,MCP Tools / Lifestyle / Service Discovery / Candidate Search / Places / Textual location / Place lookup / Availability-unconstrained / Physical place,normalized_suffix,weather_search,6,6,1,0.166667
+weather-data_weather_sports,MCP Tools / Lifestyle / Sports Event Information / Scheduling / Team / Seasonal schedule,normalized_suffix,weather_sports,2,1,2,1.0
+weather-data_weather_timezone,MCP Tools / Lifestyle / Time Information / Timezone estimation,normalized_suffix,weather_timezone,2,1,2,1.0
+weather_find_weather_stations,MCP Tools / Lifestyle / Station Information / Observation / Stations,normalized_suffix,find_weather_stations,2,2,1,0.5
+weather_get_current_weather,MCP Tools / Lifestyle / Weather Information / Current Observation / Location / Flexible reference,normalized_suffix,GetCurrentWeather | get-current-weather | getCurrentWeather | get_current_weather,343,23,84,0.244898
+weather_get_hourly_forecast,MCP Tools / Lifestyle / Weather Information / Forecast / Geographic location / Hourly / Worldwide,normalized_suffix,get-hourly-forecast | get_hourly_forecast,44,7,21,0.477273
+weather_get_local_time,MCP Tools / Lifestyle / Time Information / Current-time retrieval / Time / Geographic location / United States-only,normalized_suffix,GetLocalTime | get-local-time | get_local_time,13,9,4,0.307692
+weather_get_weather_alerts,MCP Tools / Lifestyle / Weather Information / Weather Alert / City / Unspecified coverage,normalized_suffix,GetWeatherAlerts | get-weather-alerts | getWeatherAlerts | get_weather_alerts,95,10,20,0.210526
+weather_get_weather_forecast,MCP Tools / Lifestyle / Weather Information / Forecast / Geographic location / Daily / Global coverage,normalized_suffix,Get Weather Forecast | GetWeatherForecast | get-weather-forecast | getWeatherForecast | get_weather_forecast | get_weatherforecast,225,26,45,0.2
+whois_whois_as,MCP Tools / Infrastructure / Network Operations / Application service / Query / State,normalized_suffix,whois_as,3,2,2,0.666667
+whois_whois_domain,MCP Tools / Security / Network Reconnaissance / Lookup / Explicit Targeting / Registration lookup / Domain-only Registration Tools,normalized_suffix,whois_domain,11,5,4,0.363636
+whois_whois_ip,MCP Tools / Security / Network Reconnaissance / Lookup / Explicit Targeting / Registration lookup / Domain-only Registration Tools,normalized_suffix,whois_ip,7,4,3,0.428571
+whois_whois_tld,MCP Tools / Infrastructure / Documentation Discovery / Documentation locator / Specified / Network registry,normalized_suffix,whois_tld,4,3,2,0.5
+wikipedia_extract_key_facts,MCP Tools / Research / Content Summarization,normalized_suffix,extract_key_facts,3,1,3,1.0
+wikipedia_get_article,MCP Tools / Research / Reference Retrieval / Retrieval / Document / General document / Article,normalized_suffix,get-article | getArticle | get_article,122,57,19,0.155738
+wikipedia_get_links,MCP Tools / Web / Web Extraction / Discovery / Page / Link Discovery / Browser page / Link records,normalized_suffix,getLinks | get_links,41,28,6,0.146341
+wikipedia_get_related_topics,MCP Tools / Research / Reference Retrieval / Derivation / Collection / Topic discovery,normalized_suffix,get_related_topics,8,6,3,0.375
+wikipedia_get_sections,MCP Tools / Productivity / Work Management / Work List / Retrieval / Section collection / Project scope,normalized_suffix,GetSections | get-sections | getSections | get_sections,47,32,9,0.191489
+wikipedia_get_summary,MCP Tools / Research / Content Summarization,normalized_suffix,GetSummary | get-summary | getSummary | get_summary,129,100,7,0.054264
+wikipedia_search_wikipedia,MCP Tools / Research / Reference Retrieval / Discovery / Article records / Query selection / Encyclopedia / Search results / General Encyclopedia,normalized_suffix,searchWikipedia | search_wikipedia,43,6,15,0.348837
+wikipedia_summarize_article_for_query,MCP Tools / Research / Reference Retrieval / Discovery / Article records / Query selection / Encyclopedia / Article summaries,normalized_suffix,summarize_article_for_query,2,1,2,1.0
+wikipedia_summarize_article_section,MCP Tools / Research / Content Summarization,normalized_suffix,summarize_article_section,2,1,2,1.0
