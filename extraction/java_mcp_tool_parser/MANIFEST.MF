@@ -1,0 +1,4 @@
+Manifest-Version: 1.0
+Main-Class: io.modelcontextprotocol.staticanalysis.JavaMcpToolParser
+Class-Path: ../lib/javaparser-core-3.26.2.jar
+
