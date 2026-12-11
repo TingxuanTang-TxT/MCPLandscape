@@ -34,7 +34,7 @@ def summarize(root):
 
 if __name__ == "__main__":
     p = argparse.ArgumentParser(description=__doc__)
-    p.add_argument("--taxonomy", type=Path, default=Path(__file__).resolve().parents[1] / "taxonomy" / "taxonomy.json")
+    p.add_argument("--taxonomy", type=Path, default=Path(__file__).with_name("released_taxonomy.zip"))
     p.add_argument("--output", type=Path, default=Path("rq1_summary.csv"))
     a = p.parse_args()
     rows = summarize(read_root(a.taxonomy))

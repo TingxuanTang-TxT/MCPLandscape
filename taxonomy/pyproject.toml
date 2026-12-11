@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mcp-taxonomy-platform"
+version = "0.1.0"
+requires-python = ">=3.11"
+dependencies = [
+  "psycopg[binary]>=3.2,<4",
+  "pgvector>=0.3,<1",
+  "fastapi>=0.115,<1",
+  "uvicorn[standard]>=0.30,<1",
+  "pydantic>=2.9,<3",
+  "numpy>=2,<3",
+]
+
+[project.scripts]
+taxonomy-platform = "mcp_taxonomy_platform.platform_cli:main"
+taxonomy-api = "mcp_taxonomy_platform.taxonomy_web_api:main"
+taxonomy-sampling-experiment = "mcp_taxonomy_platform.taxonomy_sampling_experiment:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

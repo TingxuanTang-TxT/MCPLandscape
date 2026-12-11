@@ -1,0 +1,68 @@
+{
+  "schema_version": 2,
+  "parser_backend": "python_ast_mcp_v2",
+  "generated_at": "2026-12-11T08:43:22-05:00",
+  "input": {
+    "mode": "project_dir",
+    "path": "/workspace/scratch/b3000ebfdaa7/work/MCP-Landscape/examples"
+  },
+  "output": {
+    "global_tools_jsonl": "-",
+    "global_summary": "python_mcp_tool_global_summary.json",
+    "project_tools_name": "V2-python_mcp_tools.jsonl",
+    "project_tools_enabled": false,
+    "project_summary_name": "mcp_tool_extraction_summary.json",
+    "project_summary_enabled": false,
+    "failures_jsonl": null
+  },
+  "config": {
+    "parser_backend": "python_ast_mcp_v2",
+    "workers": 18,
+    "include_location": false,
+    "resume": false,
+    "max_file_size_mb": 2.0
+  },
+  "totals": {
+    "server_count": 1,
+    "processed_server_count": 1,
+    "scanned_server_count": 1,
+    "resumed_server_count": 0,
+    "resume_missing_project_summary_count": 0,
+    "parsed_files": 1,
+    "skipped_large_files": 0,
+    "failure_count": 0,
+    "raw_tool_count": 2,
+    "unique_tool_count": 2,
+    "duplicate_tool_count": 0,
+    "elapsed_ms": 5
+  },
+  "pattern_counts_raw": {
+    "decorator_explicit": 0,
+    "decorator_implicit": 2,
+    "custom_tool_decorator": 0,
+    "object_registration": 0,
+    "method_registration": 0,
+    "list_tools_dispatch": 0
+  },
+  "description": {
+    "with_description_count": 2,
+    "without_description_count": 0
+  },
+  "return": {
+    "with_return_count": 2,
+    "without_return_count": 0
+  },
+  "servers": [
+    {
+      "server_name": "examples",
+      "project_path": "/workspace/scratch/b3000ebfdaa7/work/MCP-Landscape/examples",
+      "parser_backend": "python_ast_mcp_v2",
+      "raw_tool_count": 2,
+      "unique_tool_count": 2,
+      "duplicate_tool_count": 0,
+      "failure_count": 0,
+      "parsed_files": 1,
+      "skipped_large_files": 0
+    }
+  ]
+}

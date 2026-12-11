@@ -1,0 +1,11 @@
+[package]
+name = "rust_mcp_tool_parser_native"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+proc-macro2 = { version = "1", features = ["span-locations"] }
+quote = "1"
+serde_json = "1"
+syn = { version = "2", features = ["full", "visit", "extra-traits"] }
+walkdir = "2"
